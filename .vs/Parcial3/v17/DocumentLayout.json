@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\models\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\models\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\controllers\\libroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\controllers\\libroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\views\\libros\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\views\\libros\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\views\\libros\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\views\\libros\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\views\\libros\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\views\\libros\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\views\\libros\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\views\\libros\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|c:\\users\\nicole\\documents\\programacion\\proyecto\\parcial3\\parcial3\\views\\libros\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{355054EF-2945-49D1-8247-61BE5ADEA099}|Parcial3\\Parcial3.csproj|solutionrelative:parcial3\\views\\libros\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Parcial3\\Views\\Libros\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Delete.cshtml",
+              "RelativeToolTip": "Parcial3\\Views\\Libros\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:57:04.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Details.cshtml",
+              "RelativeDocumentMoniker": "Parcial3\\Views\\Libros\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Details.cshtml",
+              "RelativeToolTip": "Parcial3\\Views\\Libros\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:56:34.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Parcial3\\Views\\Libros\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Edit.cshtml",
+              "RelativeToolTip": "Parcial3\\Views\\Libros\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:55:53.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Create.cshtml",
+              "RelativeDocumentMoniker": "Parcial3\\Views\\Libros\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Create.cshtml",
+              "RelativeToolTip": "Parcial3\\Views\\Libros\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:55:10.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Index.cshtml",
+              "RelativeDocumentMoniker": "Parcial3\\Views\\Libros\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Views\\Libros\\Index.cshtml",
+              "RelativeToolTip": "Parcial3\\Views\\Libros\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T04:53:20.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibrosController.cs",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Controllers\\LibrosController.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Controllers\\LibrosController.cs",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Controllers\\LibrosController.cs",
+              "RelativeToolTip": "Parcial3\\Controllers\\LibrosController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAiwGIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:34:50.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Models\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Models\\LibraryContext.cs",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Models\\LibraryContext.cs",
+              "RelativeToolTip": "Parcial3\\Models\\LibraryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:27:42.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Models\\Libro.cs",
+              "RelativeDocumentMoniker": "Parcial3\\Models\\Libro.cs",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Models\\Libro.cs",
+              "RelativeToolTip": "Parcial3\\Models\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T04:25:54.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Web.config",
+              "RelativeDocumentMoniker": "Parcial3\\Web.config",
+              "ToolTip": "C:\\Users\\Nicole\\Documents\\Programacion\\Proyecto\\Parcial3\\Parcial3\\Web.config",
+              "RelativeToolTip": "Parcial3\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-23T04:21:15.501Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

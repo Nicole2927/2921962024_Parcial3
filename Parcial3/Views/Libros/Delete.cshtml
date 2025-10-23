@@ -1,0 +1,32 @@
+﻿@model Parcial3.Models.Libro
+
+@{
+    ViewBag.Title = "Eliminar Libro";
+}
+
+<h2>Eliminar Libro</h2>
+
+<h3>¿Está seguro de eliminar este libro?</h3>
+
+<div>
+    <h4>Libro</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>Título</dt>
+        <dd>@Model.Titulo</dd>
+
+        <dt>ISBN</dt>
+        <dd>@Model.ISBN</dd>
+
+        <dt>Año Publicación</dt>
+        <dd>@Model.AnioPublicacion</dd>
+    </dl>
+</div>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+    <input type="submit" value="Eliminar" class="btn btn-danger" />
+ |
+@Html.ActionLink("Cancelar", "Index")
+}

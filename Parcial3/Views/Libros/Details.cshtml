@@ -1,0 +1,27 @@
+﻿@model Parcial3.Models.Libro
+
+@{
+    ViewBag.Title = "Detalles del Libro";
+}
+
+<h2>Detalles del Libro</h2>
+
+<div>
+    <h4>Libro</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>Título</dt>
+        <dd>@Model.Titulo</dd>
+
+        <dt>ISBN</dt>
+        <dd>@Model.ISBN</dd>
+
+        <dt>Año Publicación</dt>
+        <dd>@Model.AnioPublicacion</dd>
+    </dl>
+</div>
+
+<p>
+    @Html.ActionLink("Editar", "Edit", new { id = Model.Titulo }) |
+    @Html.ActionLink("Volver a la lista", "Index")
+</p>

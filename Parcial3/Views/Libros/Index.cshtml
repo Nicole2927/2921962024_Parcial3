@@ -1,0 +1,45 @@
+﻿@model IEnumerable<Parcial3.Models.Libro>
+
+@{
+    ViewBag.Title = "Lista de Libros";
+}
+
+<h2>Lista de Libros</h2>
+
+<p>
+    @Html.ActionLink("Agregar Nuevo Libro", "Create")
+</p>
+
+<p>
+    @using (Html.BeginForm("Index", "Libro", FormMethod.Get))
+    {
+        <input type="text" name="searchString" placeholder="Buscar por título" value="@ViewBag.CurrentFilter" />
+        <input type="submit" value="Buscar" />
+    }
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>ISBN</th>
+            <th>Año Publicación</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var libro in Model)
+        {
+            <tr>
+                <td>@libro.Titulo</td>
+                @*<td>@libro.ISBN</td>*@
+                @*<td>@libro.AnioPublicacion</td>*@
+                <td>
+                    @Html.ActionLink("Detalles", "Details", new { id = libro.Titulo }) |
+                    @Html.ActionLink("Editar", "Edit", new { id = libro.Titulo }) |
+                    @Html.ActionLink("Eliminar", "Delete", new { id = libro.Titulo })
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
